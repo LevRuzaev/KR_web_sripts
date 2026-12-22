@@ -54,7 +54,7 @@ func get_server_url() -> String:
 	var cfg = ""
 	if Global.settings != null and Global.settings.has("server_ip"):
 		cfg = String(Global.settings["server_ip"]).strip_edges()
-	# Если игрок ввёл внешний адрес — используем его, иначе берём хост из браузера
+	# Если игрок ввёл внешний адрес - используем его, иначе берём хост из браузера
 	if cfg != "" and cfg != "localhost":
 		host = cfg
 	elif OS.has_feature("JavaScript"):
