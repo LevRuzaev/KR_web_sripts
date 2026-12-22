@@ -195,6 +195,6 @@ func _on_Disconnect_pressed():
     get_tree().change_scene("res://Menu.tscn")
 ```
 
-GDScript-скрипты не транслируются в JavaScript. При экспорте в HTML5 движок Godot компилируется в WebAssembly. 
+GDscript не транслируется в JavaScript. Я экспортировал игру в HTML5, а там движок Godot компилируется в WebAssembly. 
 Все ресурсы проекта, включая скрипты, упаковываются в бинарный архив index.pck. 
 В runtime браузер загружает WebAssembly-движок, который внутри себя читает .pck, интерпретирует код и выполняет его. 
